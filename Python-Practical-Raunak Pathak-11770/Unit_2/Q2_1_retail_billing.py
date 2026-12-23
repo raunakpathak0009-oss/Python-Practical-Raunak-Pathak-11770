@@ -1,5 +1,5 @@
-# Name: Your Name
-# Roll No: Your RollNo
+# Name: Raunak Pathak
+# Roll No: RU-25-11770
 # Unit: 2
 # Question: 2.1 - Modular Retail Inventory & Billing System
 # (needs billing_utils.py in the same folder)
