@@ -1,7 +1,6 @@
 # Python Practical Assignment
-
-**Name:** Your Name
-**Roll No:** Your RollNo
+# Name: Raunak Pathak
+# Roll No: RU-25-11770
 
 ## Programs (all 15 included)
 Per the guidelines, keep only the **2 questions per unit** you are submitting and update the list below.
