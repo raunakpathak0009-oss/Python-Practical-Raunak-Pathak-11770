@@ -1,5 +1,5 @@
-# Name: Your Name
-# Roll No: Your RollNo
+# Name: Raunak Pathak
+# Roll No: RU-25-11770
 # Unit: 2
 # Question: 2.3 - Fault-Tolerant Scientific Calculator & Logger
 import math
